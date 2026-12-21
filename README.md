@@ -129,7 +129,7 @@ streamlit run dashboard.py
 ## 🖼️ Architecture & Interface Preview
 
 ### n8n Automated Response Workflow
-![n8n Automated Response Workflow](asstes/n8n-workflow.png)
+![n8n Automated Response Workflow](assets/n8n-workflow.png)
 
 ### CLI Behavioral Log Analysis (Web Batch Mode — False Positive Triage)
 ![CLI output showing LogWeaver classifying a single 404 web log session as Normal Activity (False Positive) with confidence score](assets/web-log-CLI-analysis.png)
